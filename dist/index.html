@@ -18,15 +18,53 @@
     </div>
   </header>
   <main id="main">
-    <section class="hero hero-compact" id="inicio">
-      <div class="hero-photo" role="img" aria-label="Profesional revisando productos en un almacén farmacéutico"></div>
-      <div class="container hero-content"><div class="hero-copy"><span class="eyebrow">Distribuidora San Antonio</span><h1>Bienvenido</h1><p>Encuentra tus productos y envíanos tu solicitud de pedido.</p><div class="hero-actions"><a class="btn btn-primary" href="#productos">Ver catálogo</a><button class="btn btn-light" data-open-cart>Mi pedido <span class="cart-badge" data-cart-count>0</span></button></div><div class="availability-note">Confirmamos disponibilidad contigo por WhatsApp.</div></div></div>
+    <section class="hero hero-commercial" id="inicio">
+      <div class="container hero-content" id="heroContent">
+        <div class="hero-copy">
+          <span class="eyebrow">Distribuidora San Antonio</span>
+          <h1>Tu aliado en distribución farmacéutica.</h1>
+          <p>Encuentra los productos de nuestro catálogo y realiza tu solicitud de pedido de manera sencilla.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#productos">Ver catálogo</a><button class="btn btn-light" data-open-cart>Mi pedido <span class="cart-badge" data-cart-count>0</span></button></div>
+          <div class="availability-note">Confirmamos disponibilidad contigo por WhatsApp.</div>
+        </div>
+        <section class="featured-panel" id="featuredPanel" aria-labelledby="featuredHeading" aria-roledescription="carrusel" hidden>
+          <div class="featured-top">
+            <h2 id="featuredHeading">Productos destacados</h2>
+          </div>
+          <div class="featured-slide">
+            <div class="featured-photo"><img id="featuredImage" alt="" width="240" height="220"></div>
+            <div class="featured-copy">
+              <span class="featured-lab" id="featuredLab"></span>
+              <h3 id="featuredName"></h3>
+              <p id="featuredDetails"></p>
+              <div class="featured-actions">
+                <button class="btn btn-primary" id="featuredAdd" type="button">Agregar al pedido</button>
+                <a class="featured-link" id="featuredView" href="#productos">Ver en catálogo <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="featured-controls" id="featuredControls">
+            <div class="featured-arrows">
+              <button class="featured-control" id="featuredPrev" type="button" aria-label="Producto anterior">‹</button>
+              <button class="featured-control" id="featuredNext" type="button" aria-label="Producto siguiente">›</button>
+            </div>
+            <div class="featured-dots" id="featuredDots" role="group" aria-label="Seleccionar producto destacado"></div>
+            <button class="featured-control featured-pause" id="featuredPause" type="button" aria-label="Pausar carrusel" title="Pausar carrusel">Ⅱ</button>
+          </div>
+          <p id="featuredAnnouncement" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+        </section>
+      </div>
+    </section>
+    <section class="lab-strip" id="laboratorios" aria-labelledby="labStripTitle" hidden>
+      <div class="container lab-strip-inner">
+        <div class="lab-strip-label"><h2 id="labStripTitle">Laboratorios</h2><p>Explora por marca</p></div>
+        <div class="lab-quick-links" id="labQuickLinks"></div>
+      </div>
     </section>
     <section class="section catalog-section" id="productos"><div class="container"><div class="section-head"><div><span class="eyebrow">Catálogo comercial</span><h2>Encuentra lo que necesitas</h2></div><button class="btn btn-navy" data-open-cart>Mi pedido <span class="cart-badge" data-cart-count>0</span></button></div>
       <div class="catalog-tools"><label class="search"><span class="sr-only">Buscar producto</span><input id="searchInput" type="search" placeholder="Buscar por nombre…" autocomplete="off"><span aria-hidden="true">⌕</span></label><label><span class="sr-only">Filtrar por laboratorio</span><select id="labFilter"><option value="">Todos los laboratorios</option></select></label><label><span class="sr-only">Filtrar por categoría</span><select id="categoryFilter"><option value="">Todas las categorías</option></select></label><label><span class="sr-only">Ordenar por</span><select id="sortOrder" aria-label="Ordenar productos"><option value="az">Nombre A–Z</option><option value="za">Nombre Z–A</option></select></label></div>
       <p class="demo-alert" id="demoAlert" hidden>Modo de verificación: los productos mostrados son ejemplos y no forman parte del catálogo público.</p><div id="productGrid" class="product-grid"></div><div id="catalogEmpty" class="empty-state"><div class="empty-icon">+</div><h3>Catálogo en preparación</h3><p>Los productos y laboratorios se publicarán aquí después de validar la información comercial autorizada.</p></div>
     </div></section>
-    <section class="section labs-section" id="laboratorios"><div class="container"><span class="eyebrow">Marcas distribuidas</span><h2>Laboratorios</h2><div class="labs-empty"><p>Esta sección está preparada para incorporar los laboratorios reales y sus productos cuando la información sea autorizada.</p></div></div></section>
     <section class="section contact-section" id="contacto"><div class="container contact-grid"><div><span class="eyebrow">Contacto</span><h2>Hablemos de tu solicitud</h2><p>Después de enviar tu lista, nuestro equipo revisará la disponibilidad y coordinará los siguientes pasos contigo.</p><button class="btn btn-primary" id="generalWhatsapp" disabled>WhatsApp corporativo pendiente</button></div><div class="contact-card"><h3>Información de contacto</h3><dl id="contactDetails"><div><dt>WhatsApp / teléfono</dt><dd>Por confirmar</dd></div><div><dt>Dirección</dt><dd>Por confirmar</dd></div><div><dt>Correo</dt><dd>Por confirmar</dd></div><div><dt>Horarios</dt><dd>Por confirmar</dd></div></dl></div></div></section>
   </main>
   <footer><div class="container footer-inner"><a class="brand brand-footer" href="#inicio"><img src="/assets/logo-san-antonio.svg" alt=""><span><strong>Distribuidora</strong> San Antonio</span></a><p>Solicitudes comerciales sujetas a confirmación de disponibilidad.</p></div></footer>
