@@ -30,7 +30,7 @@ r("ta-pediaglos-20","Pediaglos","Torico Antelo",8,"Óxido de zinc","","Pomada","
 r("ta-mentho-alcanforado-30","Mentho Alcanforado","Torico Antelo",8,"","","Ungüento balsámico","Tubo 30 g","Resfrío común","Descongestionante respiratorio y analgésico tópico que produce un efecto de calor o frío.","mentho-alcanforado-30g"),
 r("ta-mentho-alcanforado-20","Mentho Alcanforado","Torico Antelo",8,"","","Ungüento balsámico","Lata 20 g","Resfrío común","Descongestionante respiratorio y analgésico tópico que produce un efecto de calor o frío.","mentho-alcanforado-20g"),
 // Torico Antelo - alta comercial confirmada (sin foto todavía)
-r("ta-leche-magnesia-menta-120","Leche de Magnesia Sabor Menta","Torico Antelo",null,"","","","Frasco de 120 ml","Antiácidos","",""),
+r("ta-leche-magnesia-menta-120","Leche de Magnesia Sabor Menta","Torico Antelo",null,"Hidróxido de magnesio","","Suspensión oral","Frasco de 120 ml","Antiácidos","Actimilk sabor menta. Antiácido utilizado para aliviar la acidez estomacal y la indigestión ácida.","actimilk-menta"),
 
 // Portugal - páginas 9 a 14
 r("pt-aciclovir-5","Aciclovir 5 %","Portugal",9,"Aciclovir","5 %","Crema","","","Antiviral diseñado para detener la propagación del virus del herpes en el organismo.","aciclovir-portugal"),
@@ -89,10 +89,11 @@ r("pt-multi-frost-100","Multi Frost","Portugal",17,"Salicilato de metilo + mento
 r("pt-redozinc","Redozinc","Portugal",17,"Vitamina C + zinc","","Comprimidos efervescentes","","","Suplemento antioxidante que fortalece el sistema inmunológico y ayuda a prevenir estados carenciales.","redozinc"),
 r("pt-wellport","Wellport","Portugal",17,"Multivitamínico","","Jarabe","","","Jarabe estimulante del apetito, antianémico y suplemento de vitaminas del complejo B.","wellport"),
 
-// Portugal - altas comerciales confirmadas (sin fotos todavía)
-r("pt-floresta-kid-120","Repelente Floresta Kid","Portugal",null,"","","","Frasco de 120 ml","Repelentes","",""),
-r("pt-floresta-familiar-120","Repelente Floresta Familiar","Portugal",null,"","","","Frasco de 120 ml","Repelentes","",""),
-r("pt-floresta-extremo-120","Repelente Floresta Extremo","Portugal",null,"","","","Frasco de 120 ml","Repelentes","",""),
+// Portugal - altas comerciales confirmadas
+r("pt-amoxicilina-clavulanico-250-625-60","Amoxicilina + ácido clavulánico","Portugal",null,"Amoxicilina + ácido clavulánico","250 mg + 62,5 mg / 5 ml","Polvo para suspensión oral","Caja por 1 frasco de 60 ml","Antibióticos","Antibacteriano utilizado en el tratamiento de infecciones bacterianas sensibles, bajo prescripción médica.","amoxicilina-clavulanico"),
+r("pt-floresta-kid-120","Repelente Floresta Kids","Portugal",null,"DEET","7,5 %","Atomizador","Frasco de 120 ml","Repelentes","Repelente de insectos de la línea infantil. Utilizar según las edades e instrucciones del fabricante.","floresta-kids"),
+r("pt-floresta-familiar-120","Repelente Floresta Familiar","Portugal",null,"DEET","7,5 %","Atomizador","Frasco de 120 ml","Repelentes","Repelente de insectos que ayuda a prevenir picaduras de mosquitos durante actividades cotidianas.","floresta-familiar"),
+r("pt-floresta-extremo-120","Repelente Floresta Extremo","Portugal",null,"DEET","15 %","Atomizador","Frasco de 120 ml","Repelentes","Repelente de insectos que ayuda a prevenir picaduras de mosquitos durante actividades al aire libre.","floresta-extremo"),
 
 // Galenmars - páginas 18 a 21
 r("gm-diclofenaco-gel","Diclofenaco Gel","Galenmars",18,"Diclofenaco sódico","","Gel","","","Antiinflamatorio tópico para aliviar dolor y reducir inflamación directamente en la zona afectada.","diclofenaco-gel-galenmars"),
@@ -117,7 +118,7 @@ r("gm-mexigalen-15","Mexigalen 15","Galenmars",21,"Meloxicam","15 mg","Tabletas"
 r("gm-losargalen","Losargalen","Galenmars",21,"Losartán potasio","50 mg","Tabletas","","","Antihipertensivo de la familia ARA II cuya función principal es relajar y dilatar los vasos sanguíneos.","losargalen"),
 
 // Galenmars - altas comerciales confirmadas (sin fotos todavía)
-r("gm-hepadif-10","Hepadif","Galenmars",null,"","","Sobres","Caja por 10 sobres","","",""),
+r("gm-hepadif-10","Hepadif","Galenmars",null,"L-ornitina L-aspartato","3 g por sobre","Granulado","Caja por 10 sobres","Tratamiento de afecciones hepáticas","Favorece la eliminación del exceso de amoníaco; utilizado como coadyuvante en el manejo de la hiperamonemia y la encefalopatía hepática.","hepadif"),
 r("gm-sales-rehidratacion-50","Sales de Rehidratación Oral","Galenmars",null,"","","Sobres","Caja por 50 sobres","Rehidratación oral","",""),
 
 // Eutenea - página 22

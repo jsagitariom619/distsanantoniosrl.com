@@ -264,5 +264,9 @@ window.SA_PRICE_LIST={
   "ta-leche-magnesia-menta-120": {
     "price": 10.5,
     "pack": "Frasco de 120 ml"
+  },
+  "pt-amoxicilina-clavulanico-250-625-60": {
+    "price": 45,
+    "pack": "Caja por 1 frasco de 60 ml"
   }
 };
