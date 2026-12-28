@@ -241,10 +241,6 @@ window.SA_PRICE_LIST={
     "price": 71.5,
     "pack": "Caja por 10 sobres"
   },
-  "gm-sales-rehidratacion-50": {
-    "price": 115,
-    "pack": "Caja por 50 sobres"
-  },
   "pt-floresta-kid-120": {
     "price": 24.5,
     "pack": "Frasco de 120 ml"

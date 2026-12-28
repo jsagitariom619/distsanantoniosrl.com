@@ -118,7 +118,6 @@ r("gm-losargalen","Losargalen","Galenmars",21,"Losartán potasio","50 mg","Table
 
 // Galenmars - altas comerciales confirmadas (sin fotos todavía)
 r("gm-hepadif-10","Hepadif","Galenmars",null,"L-ornitina L-aspartato","3 g por sobre","Granulado","Caja por 10 sobres","Tratamiento de afecciones hepáticas","Favorece la eliminación del exceso de amoníaco; utilizado como coadyuvante en el manejo de la hiperamonemia y la encefalopatía hepática.","hepadif"),
-r("gm-sales-rehidratacion-50","Sales de Rehidratación Oral","Galenmars",null,"","","Sobres","Caja por 50 sobres","Rehidratación oral","",""),
 
 // Eutenea - página 22
 r("eu-viraleter-5g","Viraleter 5 %","Eutenea",22,"Aciclovir","5 %","Crema","Caja x 1 tubo 5 g","","Antiviral diseñado para detener la multiplicación del virus y tratar infecciones virales como herpes labial, genital, zóster y varicela.","viraleter-5g"),
