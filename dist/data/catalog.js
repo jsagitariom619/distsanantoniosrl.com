@@ -105,7 +105,6 @@ r("gm-biocefix","Biocefix","Galenmars",19,"Cefixima","400 mg","Tabletas","","","
 r("gm-ciprofloxacina-500","Ciprofloxacina","Galenmars",19,"Ciprofloxacina","500 mg","Tabletas","","","Antibiótico de amplio espectro de la familia de las fluoroquinolonas.","ciprofloxacina-500"),
 r("gm-tadalafil-20","Tadalafil","Galenmars",19,"Tadalafilo","20 mg","Tabletas","","","Se utiliza principalmente como tratamiento a demanda para la disfunción eréctil en hombres adultos.","tadalafil-20"),
 r("gm-cotrigalen-forte","Cotrigalen Forte","Galenmars",19,"Co-trimoxazol","800 mg / 160 mg","Tabletas","","","Antibiótico de amplio espectro que combina sulfametoxazol y trimetoprima.","cotrigalen-forte"),
-r("gm-hipoglicen","Hipoglicen","Galenmars",20,"Metformina","850 mg","Tabletas","","","Medicamento oral para controlar glucosa en pacientes con diabetes tipo 2 y tratar resistencia a la insulina.","hipoglicen"),
 r("gm-diclogalen","Diclogalen","Galenmars",20,"Diclofenaco","100 mg","Tabletas","","","Antiinflamatorio no esteroideo para dolores fuertes y procesos inflamatorios agudos o crónicos.","diclogalen"),
 r("gm-flucotix","Flucotix","Galenmars",20,"Fluconazol","200 mg","Cápsulas","","","Antifúngico recetado para infecciones causadas por hongos y levaduras.","flucotix"),
 r("gm-gastro-d","Gastro-D","Galenmars",20,"Pantoprazol + domperidona","","Cápsulas","","","Combinación indicada para reflujo gastroesofágico, acidez, gastritis y úlceras pépticas.","gastro-d"),
@@ -121,7 +120,6 @@ r("gm-hepadif-10","Hepadif","Galenmars",null,"L-ornitina L-aspartato","3 g por s
 
 // Eutenea - página 22
 r("eu-viraleter-5g","Viraleter 5 %","Eutenea",22,"Aciclovir","5 %","Crema","Caja x 1 tubo 5 g","","Antiviral diseñado para detener la multiplicación del virus y tratar infecciones virales como herpes labial, genital, zóster y varicela.","viraleter-5g"),
-r("eu-viraleter-20g","Viraleter 5 %","Eutenea",22,"Aciclovir","5 %","Crema","Caja x 1 tubo 20 g","","Antiviral diseñado para detener la multiplicación del virus y tratar infecciones virales como herpes labial, genital, zóster y varicela."),
 ];
 window.SA_DEMO_CATALOG=[];
 })();

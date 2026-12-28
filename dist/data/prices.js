@@ -86,7 +86,7 @@ window.SA_PRICE_LIST={
     "pack": "Caja por 100 tabletas"
   },
   "gm-diclogalen": {
-    "price": 10,
+    "price": null,
     "pack": "Caja por 100 comprimidos"
   },
   "pt-dicloxacilina-500": {
@@ -102,7 +102,7 @@ window.SA_PRICE_LIST={
     "pack": "Caja por 100 comprimidos recubiertos"
   },
   "gm-flucotix": {
-    "price": 50,
+    "price": null,
     "pack": "Caja por 100 cápsulas"
   },
   "pt-fluimexina-200": {
