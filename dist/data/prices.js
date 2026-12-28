@@ -1,6 +1,5 @@
-/* Precios comerciales autorizados desde el ERP de Distribuidora San Antonio (28/12/2026).
-   Precio en Bs por presentación comercial; null = sin precio de venta confirmado.
-   La lista se cruza por variante de catálogo, no por nombre genérico. */
+/* Precios comerciales en Bs por presentación: ERP y altas confirmadas por la distribuidora (28/12/2026).
+   null = sin precio de venta confirmado. Lista cruzada por variante de catálogo, no por nombre genérico. */
 window.SA_PRICE_LIST={
   "pt-aciclovir-5": {
     "price": 10,
@@ -241,5 +240,29 @@ window.SA_PRICE_LIST={
   "pt-complejo-b-180": {
     "price": null,
     "pack": "Frasco de 180 ml"
+  },
+  "gm-hepadif-10": {
+    "price": 71.5,
+    "pack": "Caja por 10 sobres"
+  },
+  "gm-sales-rehidratacion-50": {
+    "price": 115,
+    "pack": "Caja por 50 sobres"
+  },
+  "pt-floresta-kid-120": {
+    "price": 24.5,
+    "pack": "Frasco de 120 ml"
+  },
+  "pt-floresta-familiar-120": {
+    "price": 24.5,
+    "pack": "Frasco de 120 ml"
+  },
+  "pt-floresta-extremo-120": {
+    "price": 30.5,
+    "pack": "Frasco de 120 ml"
+  },
+  "ta-leche-magnesia-menta-120": {
+    "price": 10.5,
+    "pack": "Frasco de 120 ml"
   }
 };

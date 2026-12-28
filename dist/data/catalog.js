@@ -1,4 +1,4 @@
-/* Catálogo público extraído exclusivamente de “CATALOGO - SAN ANTONIO.pdf”. */
+/* Catálogo público: referencia original “CATALOGO - SAN ANTONIO.pdf” y altas comerciales confirmadas por la distribuidora. */
 (()=>{
 const A="/assets/products/";
 const r=(id,name,lab,page,active="",concentration="",form="",presentation="",category="",description="",img="")=>({id,name,lab,sourcePage:page,active,concentration,form,presentation,category,description,image:img?A+img+".webp":""});
@@ -13,7 +13,7 @@ r("ta-ibuxol-forte","Ibuxol Forte","Torico Antelo",3,"Ibuprofeno","200 mg / 5 ml
 r("ta-actimol-gotas","Actimol Gotas","Torico Antelo",4,"Paracetamol","100 mg / ml","Gotas","Frasco 15 ml","Analgésico - antipirético","Sirve para aliviar el dolor leve a moderado y reducir la fiebre en bebés y niños.","actimol-gotas"),
 r("ta-medaprin","Medaprin","Torico Antelo",4,"Metoclopramida","5 mg / ml","Gotas","Frasco 15 ml","Antiemético","Medicamento procinético y antiemético para aliviar y prevenir las náuseas y los vómitos.","medaprin"),
 r("ta-sulfitol","Sulfitol","Torico Antelo",4,"Sulfato ferroso + ácido fólico + vitamina C","","Gotas","Frasco 30 ml","Antianémico","Sirve para prevenir y tratar la anemia por deficiencia de hierro y estados carenciales de vitaminas.","sulfitol"),
-r("ta-leche-magnesia","Leche Magnesia","Torico Antelo",5,"","","","Frasco 120 ml","Antiácidos","Antiácido para aliviar la acidez e indigestión y laxante osmótico para el estreñimiento ocasional.","leche-magnesia"),
+r("ta-leche-magnesia","Leche de Magnesia Sin Sabor","Torico Antelo",5,"","","","Frasco 120 ml","Antiácidos","Antiácido para aliviar la acidez e indigestión y laxante osmótico para el estreñimiento ocasional.","leche-magnesia"),
 r("ta-benzo-active-locion","Benzo Active","Torico Antelo",5,"","","Loción antiescabiosa","Frasco 100 ml","Escabicida - pediculicida","Tratamiento tópico para eliminar el ácaro que causa la sarna humana y sus huevos.","benzo-active-locion"),
 r("ta-vipirox","Vipirox","Torico Antelo",5,"Violeta de genciana","","","Frasco 30 ml","Antisépticos - desinfectantes","Antiséptico y colorante de uso externo para infecciones superficiales de piel y mucosas causadas por hongos y bacterias.","vipirox"),
 r("ta-azidol","Azidol","Torico Antelo",6,"","","Jabón de azufre","60 g","Anti-acné","Para eliminar exceso de grasa, combatir el acné, tratar infecciones por hongos y aliviar la dermatitis seborreica.","azidol"),
@@ -29,6 +29,9 @@ r("ta-pediaglos-30","Pediaglos","Torico Antelo",8,"Óxido de zinc","","Crema","T
 r("ta-pediaglos-20","Pediaglos","Torico Antelo",8,"Óxido de zinc","","Pomada","Lata 20 g","Antiescaldante - quemaduras leves","Alivia escaldaduras, dermatitis del pañal y rozaduras; también se usa en heridas, quemaduras, úlceras y eczemas.","pediaglos-20g"),
 r("ta-mentho-alcanforado-30","Mentho Alcanforado","Torico Antelo",8,"","","Ungüento balsámico","Tubo 30 g","Resfrío común","Descongestionante respiratorio y analgésico tópico que produce un efecto de calor o frío.","mentho-alcanforado-30g"),
 r("ta-mentho-alcanforado-20","Mentho Alcanforado","Torico Antelo",8,"","","Ungüento balsámico","Lata 20 g","Resfrío común","Descongestionante respiratorio y analgésico tópico que produce un efecto de calor o frío.","mentho-alcanforado-20g"),
+// Torico Antelo - alta comercial confirmada (sin foto todavía)
+r("ta-leche-magnesia-menta-120","Leche de Magnesia Sabor Menta","Torico Antelo",null,"","","","Frasco de 120 ml","Antiácidos","",""),
+
 // Portugal - páginas 9 a 14
 r("pt-aciclovir-5","Aciclovir 5 %","Portugal",9,"Aciclovir","5 %","Crema","","","Antiviral diseñado para detener la propagación del virus del herpes en el organismo.","aciclovir-portugal"),
 r("pt-amlodipino-5","Amlodipino","Portugal",9,"Amlodipino","5 mg","Tabletas","","","Bloqueador de los canales de calcio utilizado habitualmente como dosis inicial para tratar la hipertensión arterial.","amlodipino-5"),
@@ -86,6 +89,11 @@ r("pt-multi-frost-100","Multi Frost","Portugal",17,"Salicilato de metilo + mento
 r("pt-redozinc","Redozinc","Portugal",17,"Vitamina C + zinc","","Comprimidos efervescentes","","","Suplemento antioxidante que fortalece el sistema inmunológico y ayuda a prevenir estados carenciales.","redozinc"),
 r("pt-wellport","Wellport","Portugal",17,"Multivitamínico","","Jarabe","","","Jarabe estimulante del apetito, antianémico y suplemento de vitaminas del complejo B.","wellport"),
 
+// Portugal - altas comerciales confirmadas (sin fotos todavía)
+r("pt-floresta-kid-120","Repelente Floresta Kid","Portugal",null,"","","","Frasco de 120 ml","Repelentes","",""),
+r("pt-floresta-familiar-120","Repelente Floresta Familiar","Portugal",null,"","","","Frasco de 120 ml","Repelentes","",""),
+r("pt-floresta-extremo-120","Repelente Floresta Extremo","Portugal",null,"","","","Frasco de 120 ml","Repelentes","",""),
+
 // Galenmars - páginas 18 a 21
 r("gm-diclofenaco-gel","Diclofenaco Gel","Galenmars",18,"Diclofenaco sódico","","Gel","","","Antiinflamatorio tópico para aliviar dolor y reducir inflamación directamente en la zona afectada.","diclofenaco-gel-galenmars"),
 r("gm-ketoconazol","Ketoconazol","Galenmars",18,"Ketoconazol","","Crema","","","Antifúngico para eliminar o frenar el crecimiento de hongos y levaduras en piel y cuero cabelludo.","ketoconazol-galenmars"),
@@ -107,6 +115,10 @@ r("gm-ibugalen-600","Ibugalen 600","Galenmars",21,"Ibuprofeno","600 mg","Tableta
 r("gm-ibugalen-800","Ibugalen 800","Galenmars",21,"Ibuprofeno","800 mg","Tabletas","","","Antiinflamatorio no esteroideo para aliviar dolor, reducir inflamación y bajar fiebre.","ibugalen-800"),
 r("gm-mexigalen-15","Mexigalen 15","Galenmars",21,"Meloxicam","15 mg","Tabletas","","","Antiinflamatorio no esteroideo para aliviar dolor, inflamación y rigidez muscular y articular.","mexigalen-15"),
 r("gm-losargalen","Losargalen","Galenmars",21,"Losartán potasio","50 mg","Tabletas","","","Antihipertensivo de la familia ARA II cuya función principal es relajar y dilatar los vasos sanguíneos.","losargalen"),
+
+// Galenmars - altas comerciales confirmadas (sin fotos todavía)
+r("gm-hepadif-10","Hepadif","Galenmars",null,"","","Sobres","Caja por 10 sobres","","",""),
+r("gm-sales-rehidratacion-50","Sales de Rehidratación Oral","Galenmars",null,"","","Sobres","Caja por 50 sobres","Rehidratación oral","",""),
 
 // Eutenea - página 22
 r("eu-viraleter-5g","Viraleter 5 %","Eutenea",22,"Aciclovir","5 %","Crema","Caja x 1 tubo 5 g","","Antiviral diseñado para detener la multiplicación del virus y tratar infecciones virales como herpes labial, genital, zóster y varicela.","viraleter-5g"),
