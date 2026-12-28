@@ -100,7 +100,6 @@ r("gm-diclofenaco-gel","Diclofenaco Gel","Galenmars",18,"Diclofenaco sódico",""
 r("gm-ketoconazol","Ketoconazol","Galenmars",18,"Ketoconazol","","Crema","","","Antifúngico para eliminar o frenar el crecimiento de hongos y levaduras en piel y cuero cabelludo.","ketoconazol-galenmars"),
 r("gm-hidrocortizona","Hidrocortizona","Galenmars",18,"Hidrocortizona","1 %","Crema","Tubo 10 g","","Corticoide antiinflamatorio, antialérgico e inmunosupresor para inflamación, enrojecimiento, ardor y picazón.","hidrocortizona-galenmars"),
 r("gm-albendazol-400","Albendazol","Galenmars",18,"Albendazol","400 mg","Tabletas masticables","","","Antiparasitario de amplio espectro para eliminar lombrices intestinales y tratar infecciones causadas por larvas.","albendazol-400"),
-r("gm-atorvastatina-20","Atorvastatina","Galenmars",18,"Atorvastatina","20 mg","Tabletas","","","Estatina para reducir colesterol malo y triglicéridos y elevar colesterol bueno.","atorvastatina-20"),
 r("gm-cetirizina-10","Cetirizina","Galenmars",19,"Cetirizina","10 mg","Tabletas","","","Antihistamínico para aliviar síntomas de alergias estacionales y crónicas.","cetirizina-galenmars"),
 r("gm-biocefix","Biocefix","Galenmars",19,"Cefixima","400 mg","Tabletas","","","Antibiótico de la familia de las cefalosporinas de tercera generación que destruye bacterias causantes de infecciones.","biocefix"),
 r("gm-ciprofloxacina-500","Ciprofloxacina","Galenmars",19,"Ciprofloxacina","500 mg","Tabletas","","","Antibiótico de amplio espectro de la familia de las fluoroquinolonas.","ciprofloxacina-500"),

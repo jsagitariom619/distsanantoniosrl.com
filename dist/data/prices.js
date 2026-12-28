@@ -233,10 +233,6 @@ window.SA_PRICE_LIST={
     "price": 10,
     "pack": "Caja por 1 tubo de 5 g"
   },
-  "gm-atorvastatina-20": {
-    "price": null,
-    "pack": "100 tabletas"
-  },
   "pt-complejo-b-180": {
     "price": null,
     "pack": "Frasco de 180 ml"
