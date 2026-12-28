@@ -128,3 +128,17 @@
   .lab-quick-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .hero-commercial + .lab-strip + .catalog-section,.hero-commercial + .catalog-section{padding-top:38px}
 }
+
+
+/* Precio de venta por presentación comercial confirmada. */
+.product-commercial{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:auto;padding:9px 0 10px;border-top:1px solid var(--line);line-height:1.35}
+.price-value{display:block;color:var(--navy);font-size:1.18rem;font-weight:850;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.price-pack{display:block;color:#38536d;font-weight:650;font-size:.82rem;line-height:1.35;overflow-wrap:anywhere}
+.price-pending .price-value{color:#526d82;font-size:.86rem;font-weight:700;letter-spacing:0}
+.product-card .product-commercial+.btn{margin-top:0}
+.featured-commercial{width:100%;margin-top:9px}
+.featured-price-line{display:flex;flex-direction:column;gap:2px;padding-top:7px;border-top:1px solid var(--line)}
+.featured-price-line .price-value{font-size:1.2rem}
+.featured-price-line.price-pending .price-value{font-size:.8rem}
+.featured-price-line .price-pack{font-size:.78rem}
+@media(max-width:600px){.featured-commercial{margin-top:6px}.featured-price-line{padding-top:5px}.featured-price-line .price-value{font-size:1.05rem}.featured-price-line.price-pending .price-value,.featured-price-line .price-pack{font-size:.72rem}}
