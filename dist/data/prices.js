@@ -260,5 +260,9 @@ window.SA_PRICE_LIST={
   "pt-amoxicilina-clavulanico-250-625-60": {
     "price": 45,
     "pack": "Caja por 1 frasco de 60 ml"
+  },
+  "gm-top-drop-10": {
+    "price": 17.5,
+    "pack": "Caja por 1 frasco gotero de 10 ml"
   }
 };
