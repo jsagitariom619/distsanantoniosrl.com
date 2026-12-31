@@ -264,5 +264,13 @@ window.SA_PRICE_LIST={
   "gm-top-drop-10": {
     "price": 17.5,
     "pack": "Caja por 1 frasco gotero de 10 ml"
+  },
+  "gm-unigalen-15": {
+    "price": 15,
+    "pack": "Caja por 1 comprimido"
+  },
+  "gm-unigalen-inyectable": {
+    "price": 31.5,
+    "pack": "Caja por 1 ampolla de 1 ml"
   }
 };
