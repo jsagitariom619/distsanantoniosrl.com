@@ -118,6 +118,8 @@ r("gm-losargalen","Losargalen","Galenmars",21,"Losartán potasio","50 mg","Table
 // Galenmars - altas comerciales confirmadas (sin fotos todavía)
 r("gm-hepadif-10","Hepadif","Galenmars",null,"L-ornitina L-aspartato","3 g por sobre","Granulado","Caja por 10 sobres","Tratamiento de afecciones hepáticas","Favorece la eliminación del exceso de amoníaco; utilizado como coadyuvante en el manejo de la hiperamonemia y la encefalopatía hepática.","hepadif"),
 
+r("gm-top-drop-10","Top Drop","Galenmars",null,"Hipromelosa","0,3 %","Solución oftálmica","Caja por 1 frasco gotero de 10 ml","Lubricante oftálmico","Lágrimas artificiales que lubrican y humectan la superficie ocular, aliviando la sequedad y la irritación asociada al ojo seco.","top-drop-galenmars"),
+r("gm-gentamicina-oftalmica-03-10","Gentamicina 0,3 %","Galenmars",null,"Gentamicina","0,3 % p/v","Solución oftálmica","Caja por 1 frasco gotero de 10 ml","Antibiótico oftálmico","Antibiótico indicado para tratar infecciones bacterianas oculares causadas por microorganismos sensibles. Uso bajo prescripción médica.","gentamicina-oftalmica-galenmars"),
 // Eutenea - página 22
 r("eu-viraleter-5g","Viraleter 5 %","Eutenea",22,"Aciclovir","5 %","Crema","Caja x 1 tubo 5 g","","Antiviral diseñado para detener la multiplicación del virus y tratar infecciones virales como herpes labial, genital, zóster y varicela.","viraleter-5g"),
 
