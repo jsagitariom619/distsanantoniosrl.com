@@ -120,6 +120,9 @@ r("gm-hepadif-10","Hepadif","Galenmars",null,"L-ornitina L-aspartato","3 g por s
 
 // Eutenea - página 22
 r("eu-viraleter-5g","Viraleter 5 %","Eutenea",22,"Aciclovir","5 %","Crema","Caja x 1 tubo 5 g","","Antiviral diseñado para detener la multiplicación del virus y tratar infecciones virales como herpes labial, genital, zóster y varicela.","viraleter-5g"),
+
+// Asmoh Laboratories - alta comercial confirmada
+r("as-asmoclav-625","Asmoclav-625","Asmoh Laboratories",null,"Amoxicilina + clavulanato de potasio","500 mg + 125 mg","Tabletas recubiertas","Caja por 10 tabletas recubiertas","Antibióticos","Antibiótico combinado para tratar infecciones bacterianas sensibles, entre ellas algunas respiratorias, urinarias y de piel. Uso bajo prescripción médica.","asmoclav-625"),
 ];
 window.SA_DEMO_CATALOG=[];
 })();
